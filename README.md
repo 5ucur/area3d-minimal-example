@@ -1,4 +1,4 @@
-# Minimal example for Area3D custom gravity
+# Minimal example for Area3D custom gravity in Godot 4.5
 
 Related to an issue on another repo.
 
